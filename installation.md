@@ -2,7 +2,6 @@
 
 <h1 style="font-size: 3rem; text-align: center; border-bottom: 4px solid #eaecef; padding-bottom: 0.3em;" id="title">Instalação do Archlinux</h1>
 
-<a style="font-weight: 500;outline: none;position: fixed; top: 90%; right: 5px; padding: 5px 8px; background-color: green; border-radius: 3px" href="#title">Subir tutorial</a>
 
 - [1. Baixar imagem de instalação do Archlinux](#1-baixar-imagem-de-instalação-do-archlinux)
 - [2. Criar mídia de instalação](#2-criar-mídia-de-instalação)
@@ -340,7 +339,7 @@ Aplique uma FLAG sinalizando que essa partição pertence ao LVM:
 parted /dev/sda set 2 lvm on
 ~~~
 
-**<h6 style="font-size: 1.1rem">Mas como o LVM funciona?</h6>**
+**Mas como o LVM funciona?**
 
 ~~~
        +----------------+         +----------------+
@@ -412,7 +411,7 @@ Crie um Logical Volume para a partição `/`:
 lvcreate -l 100%FREE -n lvroot vg_group
 ~~~
 
->**Nota:** O argumento `-l` define que o espaço reservado para a partição tem um valor dinâmico, nesse caso ele vai ocupar todo espaço livre do grupo de volumes.
+>**Nota:** O argumento `-l` define que o espaço reservado para a partição tem um valor dinâmico, nesse caso ele vai ocupar todo espaço livre do grupo de volumes. O argumento `-n` define o nome do volume lógico, nesse caso **lvroot**. O último argumento informa em qual grupo esse volume lógico pertencerá.
 
 Liste as informações sobre todos os volumes lógicos:
 
