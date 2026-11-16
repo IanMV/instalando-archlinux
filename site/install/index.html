@@ -1,0 +1,920 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://www.example.com/install/">
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="zensical-0.1.1">
+    
+    
+      
+        <title>Install - Documentation</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/modern/main.ebb7f775.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/modern/palette.b60ce83d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,500,500i,700,700i%7CJetBrains+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="./.." title="Documentation" class="md-header__button md-logo" aria-label="Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Install
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun-moon" viewBox="0 0 24 24"><path d="M12 2v2M14.837 16.385a6 6 0 1 1-7.223-7.222c.624-.147.97.66.715 1.248a4 4 0 0 0 5.26 5.259c.589-.255 1.396.09 1.248.715M16 12a4 4 0 0 0-4-4M19 5l-1.256 1.256M20 12h2"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <span class="md-visually-hidden">Search</span>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="Documentation" class="md-nav__button md-logo" aria-label="Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+
+    </a>
+    Documentation
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./.." class="md-nav__link">
+        
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-rocket" viewBox="0 0 24 24"><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09"/><path d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  Get started
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../markdown/" class="md-nav__link">
+        
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><title>Markdown</title><path d="M22.27 19.385H1.73A1.73 1.73 0 0 1 0 17.655V6.345a1.73 1.73 0 0 1 1.73-1.73h20.54A1.73 1.73 0 0 1 24 6.345v11.308a1.73 1.73 0 0 1-1.73 1.731zM5.769 15.923v-4.5l2.308 2.885 2.307-2.885v4.5h2.308V8.078h-2.308l-2.307 2.885-2.308-2.885H3.46v7.847zM21.232 12h-2.309V8.077h-2.307V12h-2.308l3.461 4.039z"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  Markdown in 5min
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                    
+                    
+                    
+                    
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-baixar-imagem-de-instalacao-do-arch-linux" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        <h2 style="font-size: 2.3em; border-bottom: 1px solid #eaecef; padding-bottom: 0.3em;">1. Baixar imagem de instalação do Arch Linux</h2>
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-criar-midia-de-instalacao" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        <h2 style="font-size: 2.3em; border-bottom: 1px solid #eaecef; padding-bottom: 0.3em;">2. Criar mídia de instalação</h2>
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-instalar-arch-linux" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        <h2 style="font-size: 2.3em; border-bottom: 1px solid #eaecef; padding-bottom: 0.3em;">3. Instalar Arch Linux</h2>
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Instalar Arch Linux">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-ajustar-ambiente-de-instalacao" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        <h3 style="font-size: 2.1em; ">3.1. Ajustar ambiente de instalação<h3>
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-organizar-diretorios" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        <h3 style="font-size: 2.1em;">3.2. Organizar diretórios</h3>
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3.2. Organizar diretórios">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#321-criar-tabela" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        <h4 style="font-size: 1.9rem">3.2.1. Criar tabela</h4>
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#322-particionar-discos" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        <h4 style="font-size: 1.9rem">3.2.2. Particionar discos</h4>
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3.2.2. Particionar discos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#3221-biosmbr" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        <h5  style="font-size: 1.5rem">3.2.2.1. BIOS/MBR</h5>
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3222-biosgpt" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        <h5  style="font-size: 1.5rem">3.2.2.2. BIOS/GPT</h5>
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3223-uefigpt" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        <h5  style="font-size: 1.5rem">3.2.2.3. UEFI/GPT</h5>
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3224-lvm" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        <h5 style="font-size: 1.5rem">3.2.2.4. LVM</h5>
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-montagem-do-sistema" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        <h3 style="font-size: 2.1em;">3.3. Montagem do Sistema</h3>
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#34-conectar-a-internet" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        <h3 style="font-size: 2.1em;">3.4. Conectar à internet</h3>
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#35-baixar-e-configurar-sistema" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        <h3 style="font-size: 2.1em;">3.5. Baixar e configurar sistema</h3>
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<h1 style="font-size: 3rem; border-bottom: 4px solid #eaecef; padding-bottom: 0.3em;" id="title">Instalação do Arch Linux</h1>
+
+<h2 id="1-baixar-imagem-de-instalacao-do-arch-linux"><h2 style="font-size: 2.3em; border-bottom: 1px solid #eaecef; padding-bottom: 0.3em;">1. Baixar imagem de instalação do Arch Linux</h2><a class="headerlink" href="#1-baixar-imagem-de-instalacao-do-arch-linux" title="Permanent link">&para;</a></h2>
+<p>As imagens e assinaturas de arquivo estão disponíveis  em <u><a href="https://archlinux.org/download/">https://archlinux.org/download/</a></u>.</p>
+<p>Caso não esteja familiarizado em instalar imagens linux, saiba que o que está listado na página são tipos de imagem do arch e formas de baixar as imagens. Foque no download via HTTP direto, escolha o repositório mais próximo a você para um melhor tempo e estabilidade no download (pode orientar-se pelas siglas das universidades).</p>
+<p>É sempre recomendado aplicar algumas verificações de segurança para garantir que a imagem não esteja adulterada ou corrompida. Então baixe também o arquivo <code>.sig</code> (Clique no link "PGP signature").</p>
+<p>A imagem e o arquivo de assinatura devem estar no mesmo diretório!</p>
+<p>Salve a chave PGP do arch no banco do GnuPG. A chave pública está disponível no servidor de chaves do Ubuntu:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>gpg --keyserver keyserver.ubuntu.com --recv-keys 0x54449A5C
+</span></code></pre></div>
+<p>Ou no servidor WKD (Web Key Directory):</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>gpg --auto-key-locate clear,wkd -v --locate-external-key pierre@archlinux.org
+</span></code></pre></div>
+<blockquote>
+<p><strong>Nota:</strong> Caso você esteja em um ambiente Windows, baixe o <u><a href="https://www.gpg4win.org/">gpg4win</a></u> para conseguir usar o comando.</p>
+</blockquote>
+<p>Estando no diretório dos arquivos, verifique a assinatura:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>gpg --verify archlinux-xxxx.xx.xx-x86_64.iso.sig archlinux-xxxx.xx.xx-x86_64.iso
+</span></code></pre></div>
+<p>O <em>output</em> vai ser algo parecido com isto:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>gpg: Signature made Sun 01 Mar 2026 07:46:18 AM -03
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>gpg:                using EDDSA key 3E80CA1A8B89F69CBA57D98A76A5EF9054449A5C
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>gpg:                issuer "pierre@archlinux.org"
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>gpg: Good signature from "Pierre Schmitz &lt;pierre@archlinux.org&gt;" [unknown]
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>gpg:                 aka "Pierre Schmitz &lt;pierre@archlinux.de&gt;" [unknown]
+</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>gpg: WARNING: The key's User ID is not certified with a trusted signature!
+</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a>gpg:          There is no indication that the signature belongs to the owner.
+</span><span id="__span-3-8"><a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a>Primary key fingerprint: 3E80 CA1A 8B89 F69C BA57  D98A 76A5 EF90 5444 9A5C
+</span></code></pre></div>
+<p>Vê o <code>Primary key fingerprint</code>? Ele deve ter esse valor <code>3E80 CA1A 8B89 F69C BA57  D98A 76A5 EF90 5444 9A5C</code>. Veja também se tem uma linha <code>Good signature from  "Pierre Schmitz &lt;pierre@archlinux.org&gt;"</code>. Se os dois coincidirem, sua imagem está autêntica (e consequentemente íntegra)! Não se assuste com o <code>WARNING</code> em letras garrafais, ele é apenas um aviso que diz que você não assinou a chave pública do Pierre com a sua privada, para instalar a <code>.iso</code> é o suficiente o <code>Good signature [...]</code>.</p>
+<blockquote>
+<p><strong>Nota:</strong> A verificação por PGP (Pretty Good Privacy) permite verificar a autenticidade e a integridade de um arquivo. O desenvolvedor assina o arquivo com uma chave privada, e a assinatura é verificada com a chave pública correspondente.</p>
+<p>O <em>fingeprint</em> é como a identidade da chave pública. Ele permanece imutável enquanto a chave pública for a mesma.</p>
+<p>Você pode pensar: “De que adianta conferir o <em>fingerprint</em> no site oficial se um invasor conseguir hackeá-lo e substituir tanto a ISO quanto a chave pública?”. É uma preocupação válida.</p>
+<p>Ao buscar a chave em servidores independentes (como o da Canonical) e comparar seu fingerprint com outras fontes confiáveis, como wikis, fóruns antigos e publicações dos próprios desenvolvedores, você aumenta a confiança de que a chave é legítima e, consequentemente, de que a assinatura do arquivo é confiável.</p>
+<p>Este tutorial também serve como uma referência adicional para comparação do fingerprint.</p>
+</blockquote>
+<h2 id="2-criar-midia-de-instalacao"><h2 style="font-size: 2.3em; border-bottom: 1px solid #eaecef; padding-bottom: 0.3em;">2. Criar mídia de instalação</h2><a class="headerlink" href="#2-criar-midia-de-instalacao" title="Permanent link">&para;</a></h2>
+<p>É necessário usar um CD, pendrive ou cartão de memória inicializável com a imagem de instalação do arch, para enfim começar a montar o sistema!</p>
+<p>Você precisa de um programa que crie uma mídia de instalação, e tem um leque de opções por ai, com a grande maioria suportando Arch Linux. Você pode usar <u><a href="https://rufus.ie/pt_BR/#download">Rufus</a></u> ou <u><a href="https://www.ventoy.net/en/download.html">Ventoy</a></u>.</p>
+<p>Pode verificar a integridade dos arquivos deles também (não a autenticidade).</p>
+<p>Por exemplo o <em>checksum</em> do ventoy no linux:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>sha256sum ventoy-x.x.xx-linux.tar.gz
+</span></code></pre></div>
+<p>Em ambiente Windows:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>certutil -hashfile ventoy-x.x.xx-windows.zip SHA256
+</span></code></pre></div>
+<p>O número no <em>output</em> deve bater com o número contido no arquivo <code>sha256.txt</code> da <a href="https://github.com/ventoy/Ventoy/releases">última versão</a>. O Ventoy ao contrário da <code>.iso</code> do arch não possui a verificação PGP.</p>
+<h2 id="3-instalar-arch-linux"><h2 style="font-size: 2.3em; border-bottom: 1px solid #eaecef; padding-bottom: 0.3em;">3. Instalar Arch Linux</h2><a class="headerlink" href="#3-instalar-arch-linux" title="Permanent link">&para;</a></h2>
+<h3 id="31-ajustar-ambiente-de-instalacao"><h3 style="font-size: 2.1em; ">3.1. Ajustar ambiente de instalação<h3><a class="headerlink" href="#31-ajustar-ambiente-de-instalacao" title="Permanent link">&para;</a></h3>
+<p>Essas configurações não influenciarão como o sistema final ficará, apenas ajuda enquanto o sistema é instalado. Mais pra frente algumas dessas configurações deverão ser ajustadas novamente no sistema final.</p>
+<p>Liste os leiautes de teclado disponíveis:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>localectl list-keymaps
+</span></code></pre></div>
+<p>Uma lista extensa de leiautes vai aparecer, tantos que vão extrapolar a tela do terminal e você não vai conseguir ver todos. Use as teclas <code>Page Up</code> e <code>Page Down</code>, respectivamente para subir e descer na tela. Saia apertando <code>q</code>.</p>
+<p>Escolha o leiaute do seu teclado, daqueles que você listou:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>loadkeys br-abnt2
+</span></code></pre></div>
+<blockquote>
+<p><strong>Nota:</strong> O leiaute <strong>br-abnt2</strong> é o padrão do teclados brasileiros, mas escolha o que se encaixa corretamente com o seu!</p>
+</blockquote>
+<p>Opte por usar o comando abaixo para limpar a tela do terminal:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>clear
+</span></code></pre></div>
+<p>Alguns monitores apresentam uma grande densidade de pixels, se for o seu caso, notará que as letras estão bem miúdas.</p>
+<p>Liste as fontes de console disponíves:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>ls /usr/share/kbd/consolefonts/
+</span></code></pre></div>
+<p>Escolha uma fonte:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>setfont ter-128b
+</span></code></pre></div>
+<p>Veja informações úteis do seu relógio:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>timedatectl
+</span></code></pre></div>
+<p>Arrume o seu fuso horário:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>timedatectl set-timezone America/Sao_Paulo
+</span></code></pre></div>
+<h3 id="32-organizar-diretorios"><h3 style="font-size: 2.1em;">3.2. Organizar diretórios</h3><a class="headerlink" href="#32-organizar-diretorios" title="Permanent link">&para;</a></h3>
+<p>Vindo do Windows ou de distribuições linux mais abstratas você pode nunca ter lidado com partições, e talvez nem saiba o que sejam. Mal sabe você que são elas quem ajudam com a manutenção e organização do sistema. Elas são divisões lógicas nos espaços físicos dos SSDs e HDDs reservadas para determinados tipos de arquivos (arquivos pessoais e configurações, <em>logs</em> do sistema, arquivos do sistema, entre muitos outros).</p>
+<p>Se já teve que formatar seu Windows, teve de escolher manter os seus arquivos pessoais, ou apagar eles. Bem, escolher manter eles só é possível porque esses arquivos estão armazenados em uma partição diferente da partição em que o arquivos de sistema estão instalados.</p>
+<p>Essas divisões lógicas são referenciadas em uma tabela de partição, essa que ajuda a localizar as partições, para que os seus dados possam ser lidos e armazenados. Existem muitas tabelas de partições, mas para usarmos o Arch devemos usar a GPT (GUID Partition Table). As outras são de nichos específicos: sitemas embarcados e outros. Pode ser que, muitos raros os casos, a placa-mãe da máquina que você está usando seja antiga, e não consiga reconhecer a tabela GPT. Então você vai usar a tabela MBR (Master Boot Record).</p>
+<p>A MBR foi criada na década de 80, ela usa padrão antigo que servia para computadores muito limitados em comparação com hoje em dia. Ela foi criada para inicialização BIOS (Basic Input/Output System), mas essa também está defasada. A tabela MBR tem um limite de reconhecer no máximo 4 partições e é compatível com discos de no máximo 2 terabytes (o excesso fica inutilizável).</p>
+<p>O padrão moderno hoje, para computadores muito mais potentes comparados a antigamente é a tabela GPT. Criada para que a inicialização UEFI (Unified Extensible Firmware Interface). Essa consegue suportar até 128 partições e é compatível com discos com até 9 zetabytes</p>
+<p>Vale lembrar, mesmo que o seu pc/notebook use inicialização BIOS. <strong>Ele ainda pode suportar GPT!</strong> GPT não foi desenvolvido exatamente para esse modo de inicialização, mas ainda há compatibilidade.</p>
+<p>Verifique seu modo de inicialização:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a>cat /sys/firmware/efi/fw_platform_size
+</span></code></pre></div>
+<p>Se retornar que o diretório não existe, você inicializou em modo BIOS. Se retornou os bits do processador, iniciou em modo UEFI. Esses modos são definidos nas configurações da sua placa mãe.</p>
+<p>Algumas placas mães permitem alternar entre os modos, é recomendado usar UEFI. Acesse reniciando seu pc/notebook e apertando, normalmente F2, F10 ou Delete, repetidamente.</p>
+<p>Antes de criar a tabela e as partições é necessário saber qual disco é o correto.</p>
+<p>Isso lista todos os discos (dispositivos de armzenamento) em que sua máquina está conectada:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a>lsblk -l
+</span></code></pre></div>
+<p><abbr title="Inserir imagem acima do texto">Percebe-se que estou usando o VirtualBox para emular uma máquina.</abbr></p>
+<blockquote>
+<p><strong>Nota:</strong> O dispositivo loop0, não é um disco físico ligado na máquina, como o sda. Durante a instalação, o sistema do arch é carregado na memória RAM. Isso nos permite que consigamos executar programas como o <code>fdisk -l</code>, o arch faz a máquina pensar que o que está carregado na memória é um disco de fato.</p>
+</blockquote>
+<p><strong>Nessa parte você tem que tomar cuidado para não particionar o disco errado</strong>. Todos os dispositivos de armazenamento de memória, como Cartões SD e pendrives vão aparecer. Normalmente os HDDs ou SSDs SATA III aparecem como sda, sdb, sdc... Para os SSDs NVMe, os discos aparecem como nvme0n1, nvme1n1...</p>
+<p>Só que eu tenho certeza que seu disco já tem um sistema, ou arquivos pessoais. Se você vêm de outra distribuição linux, seus arquivos pessoais e configurações provavelmente estão na partição
+<code>/home</code>. <strong>Caso queira mantê-los, a tabela e essa partição devem ficar como já estão, intactos.</strong></p>
+<p>Veja também que alguns dispositivos terminam em números como: sda<strong>1</strong> e sda<strong>2</strong>, nvme0n1<strong>p1</strong> e nvme0n1<strong>p2</strong>. Eles na verdade são as partições de cada disco. A partição sda1 sendo do disco sda, a partição nvme0n1p1 sendo do disco nvme0n1.</p>
+<p>Se abitue com o comando <code>parted</code>(<u><a href="https://www.gnu.org/software/parted/manual/parted.html">veja a documentação</a></u>), ele será muito utilizado:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a>parted [option] device [command [argument]]
+</span></code></pre></div>
+<h4 id="321-criar-tabela"><h4 style="font-size: 1.9rem">3.2.1. Criar tabela</h4><a class="headerlink" href="#321-criar-tabela" title="Permanent link">&para;</a></h4>
+<p>Para iniciar uma tabela caso já tenha um sistema, é preciso excluir as partições existentes.</p>
+<p>Exclua as partições existentes com:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-16-1"><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a>parted /dev/sda rm 1
+</span></code></pre></div>
+<blockquote>
+<p><strong>Nota:</strong> O número das partições é o número depois do dispositivo. O comando acima elimina a partição 1 do dispositivo sda.</p>
+</blockquote>
+<p>Este comando apenas remove a referência dessa partição da tabela, os arquivos não são excluídos!</p>
+<p><strong>Faça o processo acima com todas as partições antes de prosseguir.</strong></p>
+<p>Crie ou altere a tabela de partição agora:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-17-1"><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a>parted /dev/sda mklabel gpt
+</span></code></pre></div>
+<blockquote>
+<p><strong>Nota:</strong> Lembre-se de trocar /dev/sda pelo caminho correto do seu disco, se for diferente.</p>
+</blockquote>
+<p>Se você precisa da tabela MBR use:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-18-1"><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a>parted /dev/sda mklabel msdos
+</span></code></pre></div>
+<p>Para conferir que a tabela foi criada:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-19-1"><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a>fdisk -l
+</span></code></pre></div>
+<h4 id="322-particionar-discos"><h4 style="font-size: 1.9rem">3.2.2. Particionar discos</h4><a class="headerlink" href="#322-particionar-discos" title="Permanent link">&para;</a></h4>
+<p>Você pode não saber exatamente como quer particionar o sistema nesse momento, e pode querer mudar mais pra frente. O particionamento normal não permite que possamos alterar as partições (não sem muita dificuldade).</p>
+<p>Então usar a ferramenta LVM (Logical Volume Manager) é uma boa alternativa. Ela usa apenas uma grande partição do disco, mas cria uma camada lógica por cima que permite alterar partições com muita facilidade. Ao invés de termos partições engessadas, temos uma camada de lógica com partições dinâmicas. <strong>O <em>trade-off</em> de usar essa ferramenta é que ela causa mais <em>overheading</em> para <em>cpu</em> processar os arquivos.</strong></p>
+<p>Mas antes de usar o LVM, é importante saber que ele não é compatível com <em>bootloaders</em>. O que é isso você se pergunta. Os <em>bootloaders</em> são a ponte entre a inicialização BIOS ou UEFI e o kernel do linux. É o GRUB, por exemplo, que inicia o <code>systemd</code>. O <em>bootloader</em> deve estar em uma partição normal para que o sistema de inicialização reconheça.</p>
+<p>O GRUB é moderno e amplamente utilizado para qualquer que seja a finalidade do sistema.</p>
+<p>Lidarei com todas as situações possíveis para te ajudar com as suas demandas. Você pode estar nas seguintes situações: <u>BIOS/MBR</u>, <u>BIOS/GPT</u> e <u>UEFI/GPT</u>. Respectivamente sistema de inicialização e tabela.</p>
+<p>Pode pular para a sua situação específica, mas se quiser aprender mais sobre partições e sistema de inicialização, continue lendo!</p>
+<h5 id="3221-biosmbr"><h5  style="font-size: 1.5rem">3.2.2.1. BIOS/MBR</h5><a class="headerlink" href="#3221-biosmbr" title="Permanent link">&para;</a></h5>
+<p>A tabela MBR, ao ser criada, reserva os primeiros 512 Bytes do disco para o código de inicialização BIOS. O GRUB aproveita esse espaço e instala a sua <code>core.img</code> (imagem de carregamento do GRUB).</p>
+<p>Para que o sistema funcione, instalamos o kernel e o GRUB em uma partição, reconhecida pela placa-mãe que trata de carregar todo o sistema. A depender de quantos kernels e sistemas operacionais você vai usar, precisará alocar bastante espaço. O recomendado para a partição de boot é entre 512MiB e 1GiB, garantindo que você possa atualizar o kernel ou instalar versões alternativas (como o linux-lts) sem falta de espaço.</p>
+<p>Partição de boot:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-20-1"><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a>parted /dev/sda mkpart primary ext4 2MiB 514MiB
+</span></code></pre></div>
+<blockquote>
+<p><strong>Nota:</strong> Esse 2MiB indica aonde a partição começa dentro do disco, e o 514MiB indica aonde a partição acaba dentro do disco.</p>
+<p>Mas porque começar em 2MiB e não em 0? Bem, discos modernos são formados fisicamente por blocos de 4KiB e os controladores acessam bloco por bloco na hora da leitura e da escrita.</p>
+<p>Se as partições não estiverem alinhadas com esses blocos, os dados ocupam dois blocos por vez, o que causa maior processamento.</p>
+<p>Esse é o <strong>alinhamento de setores</strong>.</p>
+</blockquote>
+<p>Aplique uma FLAG (FLAGs fornecem informações sobre as partições) de boot para que a placa-mãe reconheça que essa partição é inicializável:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-21-1"><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a>parted /dev/sda set 1 boot on
+</span></code></pre></div>
+<p>Formate e pronto!</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-22-1"><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a>mkfs.ext4 /dev/sda1
+</span></code></pre></div>
+<h5 id="3222-biosgpt"><h5  style="font-size: 1.5rem">3.2.2.2. BIOS/GPT</h5><a class="headerlink" href="#3222-biosgpt" title="Permanent link">&para;</a></h5>
+<p>A tabela GPT, ao contrário da tabela MBR, não cria um espaço reservado para o código BIOS. Então para instalar o GRUB precisamos criar uma partição para que sua <code>core.img</code> (imagem de carregamento do GRUB) seja armazenada. Chamada de <strong>BIOS Boot Partition</strong>, não precisamos de mais de 2MiB e nem de um sistema de arquivos:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-23-1"><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a>parted /dev/sda mkpart primary 2MiB 4MiB
+</span></code></pre></div>
+<blockquote>
+<p><strong>Nota:</strong> Esse 2MiB indica aonde a partição começa dentro do disco, e o 4MiB indica aonde a partição acaba dentro do disco.</p>
+<p>Mas porque começar em 2MiB e não em 0? Bem, discos modernos são formados fisicamente por blocos de 4KiB e os controladores acessam bloco por bloco na hora da leitura e da escrita.</p>
+<p>Se as partições não estiverem alinhadas com esses blocos, os dados ocupam dois blocos por vez, o que causa maior processamento.</p>
+<p>Esse é o <strong>alinhamento de setores</strong>.</p>
+</blockquote>
+<p>Aplique uma FLAG (FLAGs fornecem informações sobre as partições) que indica que o GRUB vai ser armazenado ali:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-24-1"><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a>parted /dev/sda set 1 bios_grub on
+</span></code></pre></div>
+<p>Para que o sistema funcione, instalamos o kernel e o GRUB em uma partição, reconhecida pela placa-mãe que trata de carregar todo o sistema. A depender de quantos kernels e sistemas operacionais você vai usar, precisará alocar bastante espaço. O recomendado para a partição de boot é entre 512MiB e 1GiB, garantindo que você possa atualizar o kernel ou instalar versões alternativas (como o linux-lts) sem falta de espaço.</p>
+<p>Partição de boot:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-25-1"><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a>parted /dev/sda mkpart primary ext4 4MiB 516MiB
+</span></code></pre></div>
+<p>Aqui também aplique uma FLAG de boot para que a BIOS da placa-mãe reconheça essa partição como inicializável:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-26-1"><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a>parted /dev/sda set 2 boot on
+</span></code></pre></div>
+<p>Formate e pronto!</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-27-1"><a id="__codelineno-27-1" name="__codelineno-27-1" href="#__codelineno-27-1"></a>mkfs.ext4 /dev/sda2
+</span></code></pre></div>
+<h5 id="3223-uefigpt"><h5  style="font-size: 1.5rem">3.2.2.3. UEFI/GPT</h5><a class="headerlink" href="#3223-uefigpt" title="Permanent link">&para;</a></h5>
+<p>Diferente da inicialização BIOS, os sistemas baseados em UEFI não procuram por códigos de inicialização ocultos nos primeiros setores do disco. UEFI lê arquivos diretamente de uma partição formatada em FAT32, chamada de ESP (EFI System Partition).</p>
+<p>É dentro dessa partição que o GRUB vai instalar o seu arquivo <code>.efi</code>. O tamanho recomendado para a partição EFI varia entre 512MiB e 1GiB para garantir que haja espaço de sobra para múltiplos bootloaders ou kernels (como o linux-lts):</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-28-1"><a id="__codelineno-28-1" name="__codelineno-28-1" href="#__codelineno-28-1"></a>parted /dev/sda mkpart primary fat32 2MiB 514MiB
+</span></code></pre></div>
+<blockquote>
+<p><strong>Nota:</strong> Esse 2MiB indica onde a partição começa dentro do disco, e o 514MiB indica onde ela acaba.</p>
+<p>Mas porque começar em 2MiB e não em 0? Bem, discos modernos são formados fisicamente por blocos de 4KiB e os controladores acessam bloco por bloco na hora da leitura e da escrita.</p>
+<p>Se as partições não estiverem alinhadas com esses blocos, os dados ocupam dois blocos por vez, o que causa maior processamento.</p>
+<p>Esse é o <strong>alinhamento de setores</strong>.</p>
+</blockquote>
+<p>Aplique uma FLAG (FLAGs fornecem informações sobre as partições) de esp para que a BIOS da placa-mãe reconheça essa partição como inicializável:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-29-1"><a id="__codelineno-29-1" name="__codelineno-29-1" href="#__codelineno-29-1"></a>parted /dev/sda set 1 esp on
+</span></code></pre></div>
+<p>Formate e pronto!</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-30-1"><a id="__codelineno-30-1" name="__codelineno-30-1" href="#__codelineno-30-1"></a>mkfs.vfat -F 32 /dev/sda1
+</span></code></pre></div>
+<h5 id="3224-lvm"><h5 style="font-size: 1.5rem">3.2.2.4. LVM</h5><a class="headerlink" href="#3224-lvm" title="Permanent link">&para;</a></h5>
+<p>Use novamente o comando <code>parted</code> para definir todo o espaço restante do disco que sobrou da nossa partição de boot como uma partição só do LVM:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-31-1"><a id="__codelineno-31-1" name="__codelineno-31-1" href="#__codelineno-31-1"></a>parted /dev/sda mkpart primary 514MiB 100%
+</span></code></pre></div>
+<blockquote>
+<p><strong>Nota:</strong> Lembre-se de que os dois valores finais no comando indicam onde a partição inicia e onde termina, respetivamente. Se reservou mais ou menos espaço nas etapas anteriores, atente-se para adaptar este comando, iniciando-o exatamente no mesmo ponto onde a partição anterior terminou.</p>
+</blockquote>
+<p>Aplique uma FLAG sinalizando que essa partição pertence ao LVM:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-32-1"><a id="__codelineno-32-1" name="__codelineno-32-1" href="#__codelineno-32-1"></a>parted /dev/sda set 2 lvm on
+</span></code></pre></div>
+<p><strong>Mas como o LVM funciona?</strong></p>
+<p><div class="language-text highlight"><pre><span></span><code><span id="__span-33-1"><a id="__codelineno-33-1" name="__codelineno-33-1" href="#__codelineno-33-1"></a>       +----------------+         +----------------+
+</span><span id="__span-33-2"><a id="__codelineno-33-2" name="__codelineno-33-2" href="#__codelineno-33-2"></a>       | Logical Volume |         | Logical Volume |
+</span><span id="__span-33-3"><a id="__codelineno-33-3" name="__codelineno-33-3" href="#__codelineno-33-3"></a>       | (LV) lvhome    |         | (LV) lvroot    |
+</span><span id="__span-33-4"><a id="__codelineno-33-4" name="__codelineno-33-4" href="#__codelineno-33-4"></a>       |   -&gt; /home     |         |   -&gt; /         |
+</span><span id="__span-33-5"><a id="__codelineno-33-5" name="__codelineno-33-5" href="#__codelineno-33-5"></a>       +----------------+         +----------------+
+</span><span id="__span-33-6"><a id="__codelineno-33-6" name="__codelineno-33-6" href="#__codelineno-33-6"></a>               ↑                          ↑
+</span><span id="__span-33-7"><a id="__codelineno-33-7" name="__codelineno-33-7" href="#__codelineno-33-7"></a>               |                          |
+</span><span id="__span-33-8"><a id="__codelineno-33-8" name="__codelineno-33-8" href="#__codelineno-33-8"></a>               ----------------------------
+</span><span id="__span-33-9"><a id="__codelineno-33-9" name="__codelineno-33-9" href="#__codelineno-33-9"></a>                             ↑
+</span><span id="__span-33-10"><a id="__codelineno-33-10" name="__codelineno-33-10" href="#__codelineno-33-10"></a>                             |
+</span><span id="__span-33-11"><a id="__codelineno-33-11" name="__codelineno-33-11" href="#__codelineno-33-11"></a>                  +--------------------+
+</span><span id="__span-33-12"><a id="__codelineno-33-12" name="__codelineno-33-12" href="#__codelineno-33-12"></a>                  | Volume Group       |
+</span><span id="__span-33-13"><a id="__codelineno-33-13" name="__codelineno-33-13" href="#__codelineno-33-13"></a>                  | (VG)               |
+</span><span id="__span-33-14"><a id="__codelineno-33-14" name="__codelineno-33-14" href="#__codelineno-33-14"></a>                  | vg_group           |
+</span><span id="__span-33-15"><a id="__codelineno-33-15" name="__codelineno-33-15" href="#__codelineno-33-15"></a>                  +--------------------+
+</span><span id="__span-33-16"><a id="__codelineno-33-16" name="__codelineno-33-16" href="#__codelineno-33-16"></a>                             ↑
+</span><span id="__span-33-17"><a id="__codelineno-33-17" name="__codelineno-33-17" href="#__codelineno-33-17"></a>                             |
+</span><span id="__span-33-18"><a id="__codelineno-33-18" name="__codelineno-33-18" href="#__codelineno-33-18"></a>                  +--------------------+
+</span><span id="__span-33-19"><a id="__codelineno-33-19" name="__codelineno-33-19" href="#__codelineno-33-19"></a>                  | Physical Volume    |
+</span><span id="__span-33-20"><a id="__codelineno-33-20" name="__codelineno-33-20" href="#__codelineno-33-20"></a>                  | (PV)               |
+</span><span id="__span-33-21"><a id="__codelineno-33-21" name="__codelineno-33-21" href="#__codelineno-33-21"></a>                  | /dev/sda, /dev/sdb |
+</span><span id="__span-33-22"><a id="__codelineno-33-22" name="__codelineno-33-22" href="#__codelineno-33-22"></a>                  +--------------------+
+</span></code></pre></div>
+Esse diagrama ilustra a hierarquia do LVM.</p>
+<p>Na parte baixa da hierarquia ficam os Physical Volumes, que são os dispositivos físicos de armazenamento. São PVs aquelas partições que definimos com a flag lvm.</p>
+<p>Crie um PV com a partição que você criou com a tag de lvm:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-34-1"><a id="__codelineno-34-1" name="__codelineno-34-1" href="#__codelineno-34-1"></a>pvcreate /dev/sda2
+</span></code></pre></div>
+<p>Liste informações sobre os volumes físicos:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-35-1"><a id="__codelineno-35-1" name="__codelineno-35-1" href="#__codelineno-35-1"></a>pvdisplay
+</span></code></pre></div>
+<p>No meio da hierarquia ficam os Volumes Groups, são grupos de PVs e representam um sistema inteiro. O Arch Linux fica em um grupo de volume, se for usar <em>dual-boot</em> o seu Windows ficaria em outro grupo por exemplo.</p>
+<p>Crie um grupo e informe quais PVs fazem parte dele:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-36-1"><a id="__codelineno-36-1" name="__codelineno-36-1" href="#__codelineno-36-1"></a>vgcreate vg_group /dev/sda2
+</span></code></pre></div>
+<p>Liste informações sobre os grupos de volumes:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-37-1"><a id="__codelineno-37-1" name="__codelineno-37-1" href="#__codelineno-37-1"></a>vgdisplay
+</span></code></pre></div>
+<p>Na parte alta da hierarquia ficam os Logical Volumes, que são as nossas partições convencionais, como <code>/home</code> ou <code>/</code>.</p>
+<p>Crie um LV para a partição <code>/home</code>:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-38-1"><a id="__codelineno-38-1" name="__codelineno-38-1" href="#__codelineno-38-1"></a>lvcreate -L 5G -n lvhome vg_group
+</span></code></pre></div>
+<blockquote>
+<p><strong>Nota:</strong> O argumento <code>-L</code> define que o espaço reservado para a partição tem um valor sólido, nesse caso 5 Gigabytes. O argumento <code>-n</code> define o nome do volume lógico, nesse caso <strong>lvhome</strong>. O último argumento informa em qual grupo esse volume lógico pertencerá.</p>
+</blockquote>
+<p>Crie um LV para a partição <code>/</code>:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-39-1"><a id="__codelineno-39-1" name="__codelineno-39-1" href="#__codelineno-39-1"></a>lvcreate -l 100%FREE -n lvroot vg_group
+</span></code></pre></div>
+<blockquote>
+<p><strong>Nota:</strong> O argumento <code>-l</code> define que o espaço reservado para a partição tem um valor dinâmico, nesse caso ele vai ocupar todo espaço livre do grupo de volumes.</p>
+</blockquote>
+<p>Liste as informações sobre todos os volumes lógicos:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-40-1"><a id="__codelineno-40-1" name="__codelineno-40-1" href="#__codelineno-40-1"></a>lvdisplay
+</span></code></pre></div>
+<p>Agora que os volumes lógicos estão prontos, eles comportam-se como blocos de disco vazios. Para que possamos gravar dados neles, precisamos formatar com um Sistema de Arquivos/Ficheiros (Filesystem).</p>
+<p>O sistema de arquivos é a estrutura organizacional que dita como os dados são guardados, indexados e lidos pelo sistema operacional. No Linux, temos excelentes opções, cada uma com propósitos diferentes:</p>
+<ul>
+<li>
+<p><strong>ext4 (Fourth Extended Filesystem):</strong> É o sistema de arquivos padrão, mais estável e testado do ecossistema Linux. É extremamente robusto, seguro contra falhas de energia e possui excelente desempenho geral. É a escolha ideal e mais segura para iniciantes.</p>
+</li>
+<li>
+<p><strong>Btrfs (B-tree File System):</strong> Um sistema moderno focado em recursos avançados. Ele suporta snapshots nativos (copiar o estado do sistema instantaneamente para poder restaurá-lo em segundos caso algo quebre), compressão de dados em tempo real e redimensionamento extremamente simples.</p>
+</li>
+<li>
+<p><strong>XFS (Extensible File System):</strong> Altamente escalável e com excelente desempenho para servidores ou computadores que lidam com arquivos massivos (como bases de dados pesadas ou edição de vídeo de alta resolução).</p>
+</li>
+<li>
+<p><strong>F2FS (Flash-Friendly File System):</strong> Desenvolvido especificamente para memórias NAND Flash (como SSDs NVMe modernos e cartões SD). Ele otimiza a vida útil e a velocidade de escrita focado na arquitetura física destes dispositivos.</p>
+</li>
+</ul>
+<p>Formate as duas partições com ext4:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-41-1"><a id="__codelineno-41-1" name="__codelineno-41-1" href="#__codelineno-41-1"></a>mkfs.ext4 /dev/vg_group/lvhome
+</span><span id="__span-41-2"><a id="__codelineno-41-2" name="__codelineno-41-2" href="#__codelineno-41-2"></a>mkfs.ext4 /dev/vg_group/lvroot
+</span></code></pre></div>
+<h3 id="33-montagem-do-sistema"><h3 style="font-size: 2.1em;">3.3. Montagem do Sistema</h3><a class="headerlink" href="#33-montagem-do-sistema" title="Permanent link">&para;</a></h3>
+<p>Monte o "root" que vai servir de base para a "home":</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-42-1"><a id="__codelineno-42-1" name="__codelineno-42-1" href="#__codelineno-42-1"></a>mount /dev/vg_group/lvroot /mnt
+</span></code></pre></div>
+<p>Em seguida, crie a pasta "home":</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-43-1"><a id="__codelineno-43-1" name="__codelineno-43-1" href="#__codelineno-43-1"></a>mkdir /mnt/home
+</span><span id="__span-43-2"><a id="__codelineno-43-2" name="__codelineno-43-2" href="#__codelineno-43-2"></a>mount /dev/vg_group/lvhome /mnt/home
+</span></code></pre></div>
+<p>Voltando para o "boot", agora monte onde os arquivos de inicialização vão ser armazenados:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-44-1"><a id="__codelineno-44-1" name="__codelineno-44-1" href="#__codelineno-44-1"></a>mkdir -p /mnt/boot/efi
+</span><span id="__span-44-2"><a id="__codelineno-44-2" name="__codelineno-44-2" href="#__codelineno-44-2"></a>mount /dev/sda1 /mnt/boot/efi
+</span></code></pre></div>
+<h3 id="34-conectar-a-internet"><h3 style="font-size: 2.1em;">3.4. Conectar à internet</h3><a class="headerlink" href="#34-conectar-a-internet" title="Permanent link">&para;</a></h3>
+<p>Esta etapa não é necessária se a sua máquina está conectada à cabo.</p>
+<p>Entre no terminal do <code>iwctl</code> para configurar internet:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-45-1"><a id="__codelineno-45-1" name="__codelineno-45-1" href="#__codelineno-45-1"></a>iwctl
+</span></code></pre></div>
+<p>Identifique a sua placa de rede:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-46-1"><a id="__codelineno-46-1" name="__codelineno-46-1" href="#__codelineno-46-1"></a>device list
+</span></code></pre></div>
+<p>Substitua o nome da sua placa nos comandos posteriores.</p>
+<p>Ative a sua interface de rede:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-47-1"><a id="__codelineno-47-1" name="__codelineno-47-1" href="#__codelineno-47-1"></a>device nome set-property Powered on
+</span></code></pre></div>
+<p>Escaneie as redes locais:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-48-1"><a id="__codelineno-48-1" name="__codelineno-48-1" href="#__codelineno-48-1"></a>station nome scan
+</span></code></pre></div>
+<p>Exiba as redes encontradas:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-49-1"><a id="__codelineno-49-1" name="__codelineno-49-1" href="#__codelineno-49-1"></a>station nome get-networks
+</span></code></pre></div>
+<p>Conecte-se a sua rede:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-50-1"><a id="__codelineno-50-1" name="__codelineno-50-1" href="#__codelineno-50-1"></a>station nome connect "NOME_DA_REDE"
+</span></code></pre></div>
+<p>Um <em>prompt</em> de senha será solicitado</p>
+<h3 id="35-baixar-e-configurar-sistema"><h3 style="font-size: 2.1em;">3.5. Baixar e configurar sistema</h3><a class="headerlink" href="#35-baixar-e-configurar-sistema" title="Permanent link">&para;</a></h3>
+<p>Comando que instala o Arch Linux nos diretórios montados:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-51-1"><a id="__codelineno-51-1" name="__codelineno-51-1" href="#__codelineno-51-1"></a>pacstrap -K /mnt base linux linux-firmware lvm2 nano
+</span></code></pre></div>
+<blockquote>
+<p><strong>Nota:</strong> Os pacotes <code>base</code>, <code>linux</code> e <code>linux-firmware</code> são a base do sistema, obrigatórios para que o sistema em si exista. Já <code>lvm2</code> é obrigatório no nesse caso, ele contém as ferramentas para que o inicializador entenda as partições que criamos. Por último, o <code>nano</code> é totalmente opcional, ele é um editor de arquivos muitissimo simples de terminal e vai ser útil posteriormente para editar arquivos, ele pode ser removido sem problema algum e trocado por outro de sua escolha.</p>
+</blockquote>
+<p>Ele vai transferir os arquivos do seu pendrive para o HDD ou SSD e isso pode demorar algum tempo, tome um café!</p>
+<p>Depois de instalar tudo, precisamos salvar como o sistema foi montado gerando um arquivo chamado fstab:
+<div class="language-text highlight"><pre><span></span><code><span id="__span-52-1"><a id="__codelineno-52-1" name="__codelineno-52-1" href="#__codelineno-52-1"></a>genfstab -U /mnt &gt;&gt; /mnt/etc/fstab
+</span></code></pre></div>
+Esse arquivo contém uma tabela que informa como os sistema deve ser montado sempre que inicializar.</p>
+<p>Agora os finalmentes! Próximo passo é entrar dentro do sistema e configurar:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-53-1"><a id="__codelineno-53-1" name="__codelineno-53-1" href="#__codelineno-53-1"></a>arch-chroot /mnt
+</span></code></pre></div>
+<p>Defina o fuso horário:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-54-1"><a id="__codelineno-54-1" name="__codelineno-54-1" href="#__codelineno-54-1"></a>ln -sf /usr/share/zoneinfo/America/Sao_Paulo /etc/localtime
+</span></code></pre></div>
+<p>Sincronize o relógio do sistema com o relógio da placa-mãe:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-55-1"><a id="__codelineno-55-1" name="__codelineno-55-1" href="#__codelineno-55-1"></a>hwclock --systohc
+</span></code></pre></div>
+<p>Gere arquivos de idiomas:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-56-1"><a id="__codelineno-56-1" name="__codelineno-56-1" href="#__codelineno-56-1"></a>locale-gen
+</span></code></pre></div>
+<p>Edite o arquivo de idiomas e cole: <strong>LANG=pt_BR.UTF-8</strong></p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-57-1"><a id="__codelineno-57-1" name="__codelineno-57-1" href="#__codelineno-57-1"></a>nano /etc/locale.conf
+</span></code></pre></div>
+<p>Edite o arquivo do console virtual e cole: <strong>KEYMAP=br-abnt2</strong></p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-58-1"><a id="__codelineno-58-1" name="__codelineno-58-1" href="#__codelineno-58-1"></a>nano /etc/vconsole.conf
+</span></code></pre></div>
+<p>Edite o arquivo de nome da máquina e digite o nome da sua máquina:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-59-1"><a id="__codelineno-59-1" name="__codelineno-59-1" href="#__codelineno-59-1"></a>nano /etc/hostname
+</span></code></pre></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-circle-arrow-up" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16 12-4-4-4 4M12 16V8"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["announce.dismiss","content.code.annotate","content.code.copy","content.code.select","content.footnote.tooltips","content.tabs.link","content.tooltips","navigation.footer","navigation.indexes","navigation.instant","navigation.instant.prefetch","navigation.path","navigation.sections","navigation.top","navigation.tracking","search.highlight"],"redirect":null,"search":"../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.3cb411a8.min.js"></script>
+      
+    
+  </body>
+</html>

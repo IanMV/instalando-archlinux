@@ -1,0 +1,15 @@
+[project]
+name = "instalando-archlinux"
+version = "0.1.0"
+description = "Default template for PDM package"
+authors = [
+    {name = "Ian Matheus Veiga",email = "ianmatheusv54@gmail.com"},
+]
+dependencies = ["zensical>=0.1.1"]
+requires-python = "==3.14.*"
+readme = "README.md"
+license = "MIT"
+
+
+[tool.pdm]
+distribution = false
